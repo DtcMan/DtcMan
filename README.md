@@ -1,5 +1,11 @@
-**Reverse engineering** · Unreal Engine, Windows, static analysis
+### Reverse engineering
 
-C++, some Rust
+- Static analysis: offsets, struct layouts, ciphers
+- Unreal Engine internals: reflection, FNames, object arrays
+- Windows internals
 
-`IDA Pro` `Zydis` `C++20` `Python`
+### Also
+
+C++ development, mostly tooling. A little Rust.
+
+**Tools:** IDA Pro · Zydis · C++20 · Python · MSVC
